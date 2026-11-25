@@ -1,0 +1,8 @@
+# web
+[[window_rule]]
+match.app_id = "^firefox$"
+focus_on_activate = true
+# match.is_alone = true
+default_maximize = true
+blur = true
+opacity = 0.80
