@@ -12,6 +12,7 @@ files = [
   # so this is my own method of "lazy blur"
   # "lazy blur" means only enable blur on certain app when you ask it to blur in each's window rule settings
   "window_rules/terminal.toml",
+  "window_rules/reading.toml",
   "window_rules/firefox.toml",
   # "window_rules/code_editors.toml",
   "window_rules/settings.toml",

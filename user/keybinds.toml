@@ -130,7 +130,8 @@
 "submap[panels],N" = { action = "spawn noctalia msg panel-toggle control-center notifications", submap = "reset", repeat = false }
 "submap[panels],M" = { action = "spawn noctalia msg panel-toggle control-center media", submap = "reset", repeat = false }
 "submap[panels],V" = { action = "spawn noctalia msg panel-toggle clipboard", submap = "reset", repeat = false }
-"submap[panels],U" = { action = "spawn noctalia msg panel-toggle noctalia/umbriel-companion:panel", submap = "reset", repeat = false }
+"submap[panels],O" = { action = "spawn noctalia msg plugin fel/ocr:ocr all ocr-region", submap = "reset", repeat = false }
+# "submap[panels],U" = { action = "spawn noctalia msg panel-toggle noctalia/umbriel-companion:panel", submap = "reset", repeat = false }
 "submap[panels],Z" = { action = "spawn noctalia msg panel-toggle launcher /emo", submap = "reset", repeat = false }
 "submap[panels],Shift+Z" = { action = "spawn noctalia msg panel-toggle launcher /kao", submap = "reset", repeat = false }
 

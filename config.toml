@@ -15,7 +15,7 @@ files = [
   "user/keybinds.toml",
 
   # output
-  "machines/monolith.toml",
+  # "machines/monolith.toml",
 
   # layouts
   "user/rules.toml",

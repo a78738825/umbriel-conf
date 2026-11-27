@@ -1,0 +1,6 @@
+
+[[window_rule]]
+match.app_id = "^readest$"
+blur = true
+opacity = 0.75
+# default_maximize = true

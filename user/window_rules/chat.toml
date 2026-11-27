@@ -3,3 +3,4 @@ match.app_id = "^(discord|vesktop|cressida|org.telgram.desktop)$"
 default_workspace = "chat"
 opacity = 0.80
 blur = true
+default_maximize = true
