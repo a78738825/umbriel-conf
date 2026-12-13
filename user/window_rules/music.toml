@@ -3,3 +3,4 @@
 match.app_id = "^sonora$"
 default_workspace = "songs"
 blur = true
+default_maximize = true
