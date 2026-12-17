@@ -20,6 +20,11 @@ workspace_wallpaper = true   # mirror wallpapers in previews
 shortcuts = true             # keyboard badges on windows
 shortcut_keys = "1234567890"
 
+[[scratchpad]]
+name = "default-scratchpad"
+# modal = false
+sticky = true
+
 [[workspace]]
 name = "terminal"
 
