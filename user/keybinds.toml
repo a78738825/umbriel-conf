@@ -8,12 +8,12 @@
 "Mod+Shift+W" = { action = "spawn noctalia msg panel-toggle ishan0121/wallpaper-deck:picker", repeat = false }
 
 # ── Scratchpad (implicit default) ───────────────────────
-"Mod+Space" = { action = "scratchpad-toggle", repeat = false }
-"Mod+Shift+Space" = { action = "window-move-to-scratchpad", repeat = false }
-"Mod+Ctrl+Space" = { action = "window-restore-from-scratchpad", repeat = false }
-"Mod+Tab" = "scratchpad-focus-next"
-"Mod+Alt+Space" = "scratchpad-window-show-next"
-"Mod+Alt+Shift+Space" = "scratchpad-window-show-previous"
+"Mod+Space" = { action = "scratchpad-toggle default-scratchpad", repeat = false }
+"Mod+Shift+Space" = { action = "window-move-to-scratchpad default-scratchpad", repeat = false }
+"Mod+Ctrl+Space" = { action = "window-restore-from-scratchpad default-scratchpad", repeat = false }
+"Mod+Tab" = "scratchpad-focus-next default-scratchpad"
+"Mod+Alt+Space" = "scratchpad-window-show-next default-scratchpad"
+"Mod+Alt+Shift+Space" = "scratchpad-window-show-previous default-scratchpad"
 
 # ── Window Management ───────────────────────────────────
 "Mod+Q" = { action = "window-close", repeat = false }
@@ -74,16 +74,16 @@
 "Mod+Shift+Y" = { action = "column-set-display normal", repeat = false }
 
 # ── Workspaces ──────────────────────────────────────────
-"Mod+1" = "workspace-switch 1"
-"Mod+2" = "workspace-switch 2"
-"Mod+3" = "workspace-switch 3"
-"Mod+4" = "workspace-switch 4"
-"Mod+5" = "workspace-switch 5"
-"Mod+6" = "workspace-switch 6"
-"Mod+7" = "workspace-switch 7"
-"Mod+8" = "workspace-switch 8"
-"Mod+9" = "workspace-switch 9"
-"Mod+0" = "workspace-switch 10"
+"Mod+1" = "workspace-switch --index 1"
+"Mod+2" = "workspace-switch --index 2"
+"Mod+3" = "workspace-switch --index 3"
+"Mod+4" = "workspace-switch --index 4"
+"Mod+5" = "workspace-switch --index 5"
+"Mod+6" = "workspace-switch --index 6"
+"Mod+7" = "workspace-switch --index 7"
+"Mod+8" = "workspace-switch --index 8"
+"Mod+9" = "workspace-switch --index 9"
+"Mod+0" = "workspace-switch --index 10"
 
 "Mod+I" = { action = "workspace-previous", repeat = false }
 "Mod+U" = { action = "workspace-next", repeat = false }
@@ -92,16 +92,16 @@
 # Move window to workspace
 "Ctrl+Mod+I" = "window-move-to-workspace-previous"
 "Ctrl+Mod+U" = "window-move-to-workspace-next"
-"Shift+Mod+1" = "window-move-to-workspace 1"
-"Shift+Mod+2" = "window-move-to-workspace 2"
-"Shift+Mod+3" = "window-move-to-workspace 3"
-"Shift+Mod+4" = "window-move-to-workspace 4"
-"Shift+Mod+5" = "window-move-to-workspace 5"
-"Shift+Mod+6" = "window-move-to-workspace 6"
-"Shift+Mod+7" = "window-move-to-workspace 7"
-"Shift+Mod+8" = "window-move-to-workspace 8"
-"Shift+Mod+9" = "window-move-to-workspace 9"
-"Shift+Mod+0" = "window-move-to-workspace 10"
+"Shift+Mod+1" = "window-move-to-workspace --index 1"
+"Shift+Mod+2" = "window-move-to-workspace --index 2"
+"Shift+Mod+3" = "window-move-to-workspace --index 3"
+"Shift+Mod+4" = "window-move-to-workspace --index 4"
+"Shift+Mod+5" = "window-move-to-workspace --index 5"
+"Shift+Mod+6" = "window-move-to-workspace --index 6"
+"Shift+Mod+7" = "window-move-to-workspace --index 7"
+"Shift+Mod+8" = "window-move-to-workspace --index 8"
+"Shift+Mod+9" = "window-move-to-workspace --index 9"
+"Shift+Mod+0" = "window-move-to-workspace --index 10"
 
 # Move column to workspace
 "Ctrl+Shift+Mod+I" = "column-move-to-workspace-previous"
